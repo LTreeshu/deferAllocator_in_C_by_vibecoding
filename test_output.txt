@@ -1,0 +1,198 @@
+*/
+krowemarf rotacollArefeD gnisu noisrev elbitapmoc mroftalp-ssorC “€â c.elif_esrever * 
+c.elif_esrever elif_esrever o- artxeW- llaW- 11c=dts- gnalc :elipmoC * 
+txt.tuptuo txt.tupni elif_esrever/. :nuR * 
+/* 
+
+.cte ,ypcnrts ,nepof rof sgninraw noitacerped CVSM sserppuS //
+1 SGNINRAW_ON_ERUCES_TRC_ enifed#
+
+>h.oidts< edulcni#
+>h.bildts< edulcni#
+>h.gnirts< edulcni#
+>h.feddts< edulcni#
+>h.tnidts< edulcni#
+
+/* ===================== krowemarF rotacollArefeD  ===================== */
+
+---------- )noitinifed orcam-X( elbat punaelc ecruoseR ---------- //
+\ ELBAT_PUNAELC_ECRUOSER enifed#
+\          )esolcf ,*ELIF(X    
+)eerf  ,*rahc(X    
+
+---------- erutcurts rotacollArefeD ---------- //
+{ tcurts fedepyt
+sretniop deretsiger serots //       ;stols  **diov    
+)desunu yltnerruc( sezis noitacolla serots //       ;sezis *t_ezis    
+secruoser deretsiger yltnerruc fo rebmun //       ;tnuoc  t_ezis    
+yticapac //    ;yticapac  t_ezis    
+;rotacollArefeD }
+
+---------- IPA eroC ---------- //
+{ )yticapac t_ezis(etaerc_rotacolla_refed *rotacollArefeD citats
+;))rotacollArefeD(foezis(collam)*rotacollArefeD( = ad *rotacollArefeD    
+;LLUN nruter )ad!( fi    
+;))*diov(foezis ,yticapac(collac)**diov( =    stols>-ad    
+;))t_ezis(foezis ,yticapac(collac)*t_ezis( =    sezis>-ad    
+{ )sezis>-ad! || stols>-ad!( fi    
+;)stols>-ad(eerf        
+;)sezis>-ad(eerf        
+;)ad(eerf        
+;LLUN nruter        
+}    
+;0 =    tnuoc>-ad    
+;yticapac = yticapac>-ad    
+;ad nruter    
+}
+
+{ )ad *rotacollArefeD(spunaelc_nur_refed diov citats
+;nruter )ad!( fi    
+)OFIL( punaelc esreveR //    
+{ )i-- ;0 > i ;tnuoc>-ad = i t_ezis( rof    
+;1 - i = xdi t_ezis        
+;]xdi[stols>-ad = rtp *diov        
+{ )rtp( fi        
+sezis ni derots noitcnuf punaelc etairporppa eht llaC //            
+;]xdi[sezis>-ad))*diov()*( diov( = )*diov()renaelc*( diov            
+;)rtp(renaelc            
+;LLUN = ]xdi[stols>-ad            
+}        
+}    
+;0 = tnuoc>-ad    
+}
+
+{ )ad *rotacollArefeD(yortsed_rotacolla_refed diov citats
+;nruter )ad!( fi    
+;)ad(spunaelc_nur_refed    
+;)stols>-ad(eerf    
+;)sezis>-ad(eerf    
+;)ad(eerf    
+}
+
+noitcnuf punaelc sti htiw gnola ecruoser a retsigeR //
+{ ))*diov()renaelc*( diov ,rtp *diov ,ad *rotacollArefeD(retsiger_refed diov citats
+{ )yticapac>-ad => tnuoc>-ad( fi    
+)noitatnemelpmi elpmis( yticapac dnapxE //        
+;2 * yticapac>-ad = pac_wen t_ezis        
+;))*diov(foezis * pac_wen ,stols>-ad(collaer)**diov( = stols_wen **diov        
+;))t_ezis(foezis * pac_wen ,sezis>-ad(collaer)*t_ezis( = sezis_wen *t_ezis        
+{ )sezis_wen! || stols_wen!( fi        
+)omed rof derongi( si sa peek ,eruliaf nO //            
+;nruter            
+}        
+;stols_wen =    stols>-ad        
+;sezis_wen =    sezis>-ad        
+;pac_wen = yticapac>-ad        
+}    
+;rtp = ]tnuoc>-ad[stols>-ad    
+)ytefas rof t_rtptniu ot tsac( yarra sezis ni retniop noitcnuf punaelc erotS //    
+;renaelc)t_rtptniu()t_ezis( = ]tnuoc>-ad[sezis>-ad    
+;++tnuoc>-ad    
+}
+
+)eerf = punaelc( ti retsiger yllacitamotua dna yromem etacollA //
+{ )tnemngila t_ezis ,ezis t_ezis ,ad *rotacollArefeD(colla_refed *diov citats
+noitacolla dengila elpmiS //    
+;)1 - tnemngila + ezis(collam = rtp *diov    
+;LLUN nruter )rtp!( fi    
+;rtp)t_rtptniu( = rdda t_rtptniu    
+;)1 - tnemngila()t_rtptniu(~ & ))1 - tnemngila( + rdda( = dengila t_rtptniu    
+;dengila)*diov( = rtp_dengila *diov    
+;)eerf ,rtp_dengila ,ad(retsiger_refed    
+;rtp_dengila nruter    
+}
+
+)esolcf = punaelc( ecruoser elif a retsigeR //
+{ )pf *ELIF ,ad *rotacollArefeD(elif_retsiger_refed diov citats
+;)esolcf))*diov()*( diov( ,pf ,ad(retsiger_refed    
+}
+
+---------- sorcam punaelc citamotuA ---------- //
+)))punaelc_epocs_ad(punaelc((__etubirtta__ DRAUG_EPOCS_AD enifed#
+{ )ad **rotacollArefeD(punaelc_epocs_ad diov enilni citats
+;)ad*(yortsed_rotacolla_refed )ad*( fi    
+}
+
+\ )pac ,eman(ETAERC_AD enifed#
+)pac(etaerc_rotacolla_refed = eman *rotacollArefeD DRAUG_EPOCS_AD    
+
+/* ===================== niaM looT ===================== */
+
+ecalp ni gnirts a esreveR //
+{ )nel t_ezis ,rts *rahc(gnirts_esrever diov citats
+{ )i++ ;2 / nel < i ;0 = i t_ezis( rof    
+;]i[rts = pmt rahc        
+;]i - 1 - nel[rts = ]i[rts        
+;pmt = ]i - 1 - nel[rts        
+}    
+}
+
+{ )][vgra *rahc ,cgra tni(niam tni
+{ )3 =! cgra( fi    
+;)]0[vgra ,"n\>elif tuptuo< >elif tupni< s% :egasU" ,rredts(ftnirpf        
+;1 nruter        
+}    
+
+;]1[vgra =  emanelif_ni *rahc tsnoc    
+;]2[vgra = emanelif_tuo *rahc tsnoc    
+
+)hguone si 8 yticapac( rotacollArefeD etaerC //    
+;)8 ,ad(ETAERC_AD    
+{ )ad!( fi    
+;)"n\rotacolla etaerc ot deliaF" ,rredts(ftnirpf        
+;1 nruter        
+}    
+
+elif tupni nepO //    
+;)"r" ,emanelif_ni(nepof = nif *ELIF    
+{ )nif!( fi    
+;)"elif tupni nepo ot deliaF"(rorrep        
+;1 nruter        
+}    
+;)nif ,ad(elif_retsiger_refed    
+
+elif tuptuo nepO //    
+;)"w" ,emanelif_tuo(nepof = tuof *ELIF    
+{ )tuof!( fi    
+;)"elif tuptuo nepo ot deliaF"(rorrep        
+;1 nruter        
+}    
+;)tuof ,ad(elif_retsiger_refed    
+
+)enilteg XISOP no ycnedneped on( stegf dradnats gnisu enil yb enil daeR //    
+sretcarahc 5904 deecxe ton seod enil hcae emussa // ;]6904[enil rahc    
+{ ))nif ,)enil(foezis ,enil(stegf( elihw    
+;)enil(nelrts = nel t_ezis        
+enilwen gniliart evomeR //        
+{ )'n\' == ]1-nel[enil && 0 > nel( fi        
+;'0\' = ]nel--[enil            
+}        
+)n\r\ swodniW( nruter egairrac evomer oslA //        
+{ )'r\' == ]1-nel[enil && 0 > nel( fi        
+;'0\' = ]nel--[enil            
+}        
+
+enil desrever eht rof yromem etacollA //        
+;)1 ,1 + nel ,ad(colla_refed)*rahc( = desrever *rahc        
+{ )desrever!( fi        
+;)"n\deliaf noitacolla yromeM" ,rredts(ftnirpf            
+;1 nruter            
+}        
+esrever dna ypoC //        
+;)nel ,enil ,desrever(ypcmem        
+;'0\' = ]nel[desrever        
+;)nel ,desrever(gnirts_esrever        
+
+elif tuptuo ot etirW //        
+{ )0 < )desrever ,"n\s%" ,tuof(ftnirpf( fi        
+;)"elif tuptuo ot etirw ot deliaF"(rorrep            
+;1 nruter            
+}        
+}    
+
+,deyortsed yllacitamotua si ad ,snruter noitcnuf eht nehW //    
+.spunaelc_nur_refed gnireggirt //    
+)denaelc tsrif deretsiger tsal( nif >- tuof :redro punaelC //    
+;)emanelif_tuo ,emanelif_ni ,"n\s% >- s% :elif dessecorp yllufsseccuS"(ftnirp    
+;0 nruter    
+}
